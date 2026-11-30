@@ -128,6 +128,10 @@ Links to the CAD models and printable parts:
 
 <img src="docs/images/Drone_schematics.jpg" alt="Drone schematic" width="500">
 
+KiCad projects and custom symbol libraries:
+- [RC transmitter schematic](docs/schematics/RC/)
+- [Drone schematic](docs/schematics/Drone/)
+
 ## Testing and Current Limitations
 
 Bench testing has covered control reception in Betaflight, motor order and direction, arming and disarming, radio-loss behaviour, reconnection protection and watchdog resets.
