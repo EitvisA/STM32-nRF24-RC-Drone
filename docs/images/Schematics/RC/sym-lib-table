@@ -1,0 +1,7 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "WeAct_Black_Pill_V2.0")(type "KiCad")(uri "${KIPRJMOD}/Libraries/WeAct_Black_Pill_V2.0.kicad_sym")(options "")(descr ""))
+  (lib (name "SSD1306-128x64_OLED")(type "KiCad")(uri "${KIPRJMOD}/Libraries/SSD1306-128x64_OLED.kicad_sym")(options "")(descr ""))
+  (lib (name "TP4056")(type "KiCad")(uri "${KIPRJMOD}/Libraries/TP4056.kicad_sym")(options "")(descr ""))
+  (lib (name "StepDown_LM2596")(type "KiCad")(uri "${KIPRJMOD}/Libraries/StepDown_LM2596.kicad_sym")(options "")(descr ""))
+)

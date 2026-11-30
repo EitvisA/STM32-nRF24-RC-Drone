@@ -1,0 +1,5 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "Drone_Receiver_Modules")(type "KiCad")(uri "${KIPRJMOD}/Libraries/Drone_Receiver_Modules.kicad_sym")(options "")(descr ""))
+  (lib (name "SpeedyBee_Modules")(type "KiCad")(uri "${KIPRJMOD}/Libraries/SpeedyBee_Modules.kicad_sym")(options "")(descr ""))
+)
