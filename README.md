@@ -120,7 +120,13 @@ Links to the CAD models and printable parts:
 
 ## Wiring
 
-RC transmitter and drone wiring diagrams will be added here.
+### RC Transmitter
+
+<img src="docs/images/RC_schematic.jpg" alt="RC transmitter schematic" width="400">
+
+### Drone
+
+<img src="docs/images/Drone_schematic.jpg" alt="Drone schematic" width="400">
 
 ## Testing and Current Limitations
 
