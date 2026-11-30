@@ -129,8 +129,8 @@ Links to the CAD models and printable parts:
 <img src="docs/images/Drone_schematics.jpg" alt="Drone schematic" width="500">
 
 KiCad projects and custom symbol libraries:
-- [RC transmitter schematic](docs/Schematics/RC/)
-- [Drone schematic](docs/Schematics/Drone/)
+- [RC transmitter schematic](docs/images/Schematics/RC/)
+- [Drone schematic](docs/images/Schematics/Drone/)
 
 ## Testing and Current Limitations
 
