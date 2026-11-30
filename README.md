@@ -122,11 +122,11 @@ Links to the CAD models and printable parts:
 
 ### RC Transmitter
 
-<img src="docs/images/RC_schematic.jpg" alt="RC transmitter schematic" width="400">
+<img src="docs/images/RC_schematics.jpg" alt="RC transmitter schematic" width="400">
 
 ### Drone
 
-<img src="docs/images/Drone_schematic.jpg" alt="Drone schematic" width="400">
+<img src="docs/images/Drone_schematics.jpg" alt="Drone schematic" width="400">
 
 ## Testing and Current Limitations
 
